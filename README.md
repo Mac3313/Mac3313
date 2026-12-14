@@ -1,34 +1,34 @@
-# Senior AI Automation & Backend Systems Engineer
-### 🇵🇹 Portugal-Based Nearshore Engineering Partner (WEST / UTC+1)
+# Mac McCoy — AI Automation & Digital Operations
+### Portugal-based (Europe/Lisbon) · U.S. citizen · Available for remote contract work
 
-I act as a **Solutions Architect & Technical Bridge** between ambiguous business logic and high-performance engineering stacks. I specialize in helping remote tech startups and agencies across the UK, Europe, and the US East Coast eliminate operational friction by building resilient backend systems.
-
----
-
-### 🗺️ The Ecosystem Scaling Framework
-
-I guide engineering practices and client solutions through a strict 3-tier scaling methodology:
-
-* **Tier 1: Website Optimization & Rebuilds** — Resolving performance nodes, optimizing frontend data feeds, and eliminating edge data leaks.
-* **Tier 2: System Automation** — Constructing self-healing, multi-step backend pipelines utilizing webhooks, custom Python loops, and n8n orchestration.
-* **Tier 3: Backend Support & AI Integrations** — Architecting scalable asynchronous APIs (FastAPI), strict Pydantic validation layers, database migration lifecycles, and streaming vector-grounded RAG pipelines.
+I build practical automation and digital-operations systems for small teams: client/lead intake, onboarding, CRM updates, inbox workflows, notifications and content operations. My hands-on automation platform is **n8n**. I also build sandbox skill-upgrade projects to learn adjacent tools and patterns; those are labelled clearly below.
 
 ---
 
-### 🛠️ Production Ready Stack Foundations
+### What I can evidence
 
-* **Languages & Core Frameworks:** Asynchronous Python (FastAPI), Node.js, Shell Scripting.
-* **Data Validation & Architectures:** Strict typing via Pydantic v2, PostgreSQL (asyncpg), Redis Cache layers.
-* **AI & Advanced Search Infrastructure:** FAISS/Milvus vector arrays, Cross-Encoder Re-ranking via local SentenceTransformers, OpenAI Enterprise API interfaces.
-* **DevOps & Integrity Pipelines:** Containerized Docker layers, Secure Cryptographic Token Management (Fernet vaults).
+- **Travel-agency operations since November 2024** — roughly 15 hours/week supporting Memories Made By Magic Travel Agency with email inbox management, database/CRM management, agent onboarding and social media posting at 4–6 posts/day. Meta Analytics average reach across the agency's Facebook posts/groups rose from 80 in January 2025 to 200 in March 2025.
+- **Sandbox n8n client-onboarding workflow** — Jotform → HubSpot, Gmail, Google Drive and Telegram, with required-field validation, CRM contact creation/update, onboarding email/PDF delivery and internal notifications. Built and tested as a demonstration, not deployed for a live client.
+- **Sandbox real-estate inquiry workflow** — webhook-triggered flow using JavaScript, AI integration and Airtable to capture, structure and route inquiries. Built and tested as a demonstration.
+- **Agentplace salon agent demo** — independent customer-service agent built, published and tested from public salon information. Not an official salon deployment: https://hnviwzuumaxq.run.agentplace.io
 
----
+### Sandbox skill-upgrade builds
 
-### 💬 Let's Unbottleneck Your System Scale
+These projects were built to gain experience. They are not production client systems.
 
-Every manual operational task is a hidden leak in your business growth margins. Let's engineer a silent, automated engine that scales for your organization 24/7.
+- Python/FastAPI and RAG/document-search experiments, including FAISS, embeddings, streaming responses and cross-encoder re-ranking concepts
+- Docker/containerisation practice
+- SQLite-to-PostgreSQL migration brief
+- API schema and backend-structure practice
 
-* **Core Overlap Windows:** 14:00 – 18:00 WEST (UK / US East Coast Sync)
-* **Status:** Accepting Select Nearshore Advisory & Systems Automation Contracts.
+### How I work
 
-*To schedule a brief technical discovery review or request an evaluation of a legacy system bottleneck, reach out via my portfolio messaging channel.*
+Validate inputs. Prevent duplicates. Design error paths and alerts. Test failure cases. Document what runs where so another operator can maintain it.
+
+### Availability
+
+Weekday daytime Europe/Lisbon, with reasonable overlap by agreement. Remote contract work only; I cannot travel for work. Make, Zapier and GoHighLevel are not hands-on experience for me; n8n is where I can prove the build quality.
+
+Portfolio: https://tinyurl.com/GridOpsNotion  
+LinkedIn: https://www.linkedin.com/in/myka-mac-mccoy  
+Email: gridops3@gmail.com
